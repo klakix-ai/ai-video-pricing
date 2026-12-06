@@ -30,7 +30,7 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 | Sora | 4 | $0.100 (Sora 2, OpenAI API, 720p) | $0.700 (Sora 2 Pro, OpenAI API, 1080p) |
 | Veo | 40 | $0.030 (Veo 3.1 Lite, Google Cloud Vertex AI, 720p) | $0.600 (Veo 3.1, fal.ai, 4k) |
 | Vidu | 14 | $0.035 (Vidu Q3 Turbo, fal.ai, 540p) | $0.390 (Vidu Q4, fal.ai, 4k) |
-| Wan | 54 | $0.015 (Wan 2.2 image-to-video Flash (wan2.2-i2v-flash), Alibaba Cloud Model Studio, 480p) | $0.280 (Wan 3.0 Prime, fal.ai, 1080p) |
+| Wan | 54 | $0.015 (Wan 2.2 image-to-video Flash (wan2.2-i2v-flash), Alibaba Cloud Model Studio, 480p) | $0.2857 (Wan 3.0 (wan-3-0), Giky API, 1080p) |
 
 <details>
 <summary><b>Gemini Omni</b> (13 rows, sorted by USD/s)</summary>
@@ -420,10 +420,10 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 | Wan 3.0 | fal.ai | 480p | n/a | $0.050 | $0.250 | $0.500 | high | [link](https://fal.ai/models/alibaba/wan-3.0/text-to-video) |  |
 | Wan 3.0 (hosted by Runway) | Runway API | 480p | n/a | $0.050 | $0.250 | $0.500 | high | [link](https://docs.dev.runwayml.com/guides/pricing/) |  |
 | Wan 3.0 (wan3.0-video) | Alibaba Cloud Model Studio | 480p | n/a | $0.050 | $0.250 | $0.500 | high | [link](https://www.alibabacloud.com/help/en/model-studio/model-pricing) | promo |
-| Wan 3.0 (wan-3-0) | Giky API | 480p | n/a | $0.060 | $0.300 | $0.600 | high | [link](https://gikyapi.com/api/catalog) |  |
 | Wan 3.0 Prime | fal.ai | 480p | n/a | $0.068 | $0.340 | $0.680 | high | [link](https://fal.ai/models/alibaba/wan-3.0-prime/text-to-video) |  |
 | Wan 3.0 Prime (wan3.0-video-prime) | Alibaba Cloud Model Studio | 480p | n/a | $0.068 | $0.340 | $0.680 | high | [link](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |  |
 | Wan 3.0 | Replicate | 720p | n/a | $0.070 | $0.350 | $0.700 | high | [link](https://replicate.com/alibaba/wan-3) |  |
+| Wan 3.0 (wan-3-0) | Giky API | 480p | n/a | $0.0714 | $0.3571 | $0.7143 | high | [link](https://gikyapi.com/api/catalog) |  |
 | Wan 2.6 Flash | fal.ai | 1080p | n/a | $0.075 | $0.375 | $0.750 | high | [link](https://fal.ai/models/wan/v2.6/image-to-video/flash) |  |
 | Wan 2.6 image-to-video Flash (wan2.6-i2v-flash) | Alibaba Cloud Model Studio | 1080p | yes | $0.075 | $0.375 | $0.750 | high | [link](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |  |
 | Wan 2.2 text-to-video Plus (wan2.2-t2v-plus) | Alibaba Cloud Model Studio | 1080p | n/a | $0.100 | $0.500 | $1.00 | high | [link](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |  |
@@ -440,10 +440,10 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 | Wan 3.0 | fal.ai | 720p | n/a | $0.100 | $0.500 | $1.00 | high | [link](https://fal.ai/models/alibaba/wan-3.0/text-to-video) |  |
 | Wan 3.0 (hosted by Runway) | Runway API | 720p | n/a | $0.100 | $0.500 | $1.00 | high | [link](https://docs.dev.runwayml.com/guides/pricing/) |  |
 | Wan 3.0 (wan3.0-video) | Alibaba Cloud Model Studio | 720p | n/a | $0.100 | $0.500 | $1.00 | high | [link](https://www.alibabacloud.com/help/en/model-studio/model-pricing) | promo |
-| Wan 3.0 (wan-3-0) | Giky API | 720p | n/a | $0.120 | $0.600 | $1.20 | high | [link](https://gikyapi.com/api/catalog) |  |
 | Wan 3.0 | Replicate | 1080p | n/a | $0.140 | $0.700 | $1.40 | high | [link](https://replicate.com/alibaba/wan-3) |  |
 | Wan 3.0 Prime | fal.ai | 720p | n/a | $0.140 | $0.700 | $1.40 | high | [link](https://fal.ai/models/alibaba/wan-3.0-prime/text-to-video) |  |
 | Wan 3.0 Prime (wan3.0-video-prime) | Alibaba Cloud Model Studio | 720p | n/a | $0.140 | $0.700 | $1.40 | high | [link](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |  |
+| Wan 3.0 (wan-3-0) | Giky API | 720p | n/a | $0.1429 | $0.7143 | $1.43 | high | [link](https://gikyapi.com/api/catalog) |  |
 | Wan 2.5 (text-to-video) | Replicate | 1080p | n/a | $0.150 | $0.750 | $1.50 | high | [link](https://replicate.com/wan-video/wan-2.5-t2v) |  |
 | Wan 2.5 Preview | fal.ai | 1080p | n/a | $0.150 | $0.750 | $1.50 | high | [link](https://fal.ai/models/fal-ai/wan-25-preview/text-to-video) |  |
 | Wan 2.5 text-to-video preview (wan2.5-t2v-preview) | Alibaba Cloud Model Studio | 1080p | n/a | $0.150 | $0.750 | $1.50 | high | [link](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |  |
@@ -457,9 +457,9 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 | Wan 3.0 | fal.ai | 1080p | n/a | $0.200 | $1.00 | $2.00 | high | [link](https://fal.ai/models/alibaba/wan-3.0/text-to-video) |  |
 | Wan 3.0 (hosted by Runway) | Runway API | 1080p | n/a | $0.200 | $1.00 | $2.00 | high | [link](https://docs.dev.runwayml.com/guides/pricing/) |  |
 | Wan 3.0 (wan3.0-video) | Alibaba Cloud Model Studio | 1080p | n/a | $0.200 | $1.00 | $2.00 | high | [link](https://www.alibabacloud.com/help/en/model-studio/model-pricing) | promo |
-| Wan 3.0 (wan-3-0) | Giky API | 1080p | n/a | $0.240 | $1.20 | $2.40 | high | [link](https://gikyapi.com/api/catalog) |  |
 | Wan 3.0 Prime | fal.ai | 1080p | n/a | $0.280 | $1.40 | $2.80 | high | [link](https://fal.ai/models/alibaba/wan-3.0-prime/text-to-video) |  |
 | Wan 3.0 Prime (wan3.0-video-prime) | Alibaba Cloud Model Studio | 1080p | n/a | $0.280 | $1.40 | $2.80 | high | [link](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |  |
+| Wan 3.0 (wan-3-0) | Giky API | 1080p | n/a | $0.2857 | $1.43 | $2.86 | high | [link](https://gikyapi.com/api/catalog) |  |
 
 </details>
 
