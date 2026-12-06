@@ -8687,5 +8687,83 @@
     "confidence": "low",
     "status": "available",
     "promotion": false
+  },
+  {
+    "id": "giky-wan-3-0-480p-na-tex-ima",
+    "model_family": "Wan",
+    "model": "Wan 3.0 (wan-3-0)",
+    "version": "3.0",
+    "vendor": "Alibaba",
+    "provider": "Giky API",
+    "provider_url": "https://gikyapi.com/docs/",
+    "mode": [
+      "text-to-video",
+      "image-to-video"
+    ],
+    "resolution": "480p",
+    "audio": "n/a",
+    "billing_unit": "per_second",
+    "list_price": "amount 0.060000, unit second, currency USD",
+    "usd_per_second": 0.06,
+    "usd_per_5s": 0.3,
+    "usd_per_10s": 0.6,
+    "assumptions": "Published Giky catalog rows apply to text-to-video and image-to-video at this resolution for durations of 2–30 seconds. The catalog does not publish a separate audio rate. Example clip prices multiply the listed USD per second by output duration.",
+    "source_url": "https://gikyapi.com/api/catalog",
+    "checked_at": "2026-12-06",
+    "confidence": "high",
+    "status": "available",
+    "promotion": false
+  },
+  {
+    "id": "giky-wan-3-0-720p-na-tex-ima",
+    "model_family": "Wan",
+    "model": "Wan 3.0 (wan-3-0)",
+    "version": "3.0",
+    "vendor": "Alibaba",
+    "provider": "Giky API",
+    "provider_url": "https://gikyapi.com/docs/",
+    "mode": [
+      "text-to-video",
+      "image-to-video"
+    ],
+    "resolution": "720p",
+    "audio": "n/a",
+    "billing_unit": "per_second",
+    "list_price": "amount 0.120000, unit second, currency USD",
+    "usd_per_second": 0.12,
+    "usd_per_5s": 0.6,
+    "usd_per_10s": 1.2,
+    "assumptions": "Published Giky catalog rows apply to text-to-video and image-to-video at this resolution for durations of 2–30 seconds. The catalog does not publish a separate audio rate. Example clip prices multiply the listed USD per second by output duration.",
+    "source_url": "https://gikyapi.com/api/catalog",
+    "checked_at": "2026-12-06",
+    "confidence": "high",
+    "status": "available",
+    "promotion": false
+  },
+  {
+    "id": "giky-wan-3-0-1080p-na-tex-ima",
+    "model_family": "Wan",
+    "model": "Wan 3.0 (wan-3-0)",
+    "version": "3.0",
+    "vendor": "Alibaba",
+    "provider": "Giky API",
+    "provider_url": "https://gikyapi.com/docs/",
+    "mode": [
+      "text-to-video",
+      "image-to-video"
+    ],
+    "resolution": "1080p",
+    "audio": "n/a",
+    "billing_unit": "per_second",
+    "list_price": "amount 0.240000, unit second, currency USD",
+    "usd_per_second": 0.24,
+    "usd_per_5s": 1.2,
+    "usd_per_10s": 2.4,
+    "assumptions": "Published Giky catalog rows apply to text-to-video and image-to-video at this resolution for durations of 2–30 seconds. The catalog does not publish a separate audio rate. Example clip prices multiply the listed USD per second by output duration.",
+    "source_url": "https://gikyapi.com/api/catalog",
+    "checked_at": "2026-12-06",
+    "confidence": "high",
+    "status": "available",
+    "promotion": false
   }
 ]
