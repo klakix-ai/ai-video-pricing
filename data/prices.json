@@ -8708,12 +8708,12 @@
     "usd_per_second": 0.1945,
     "usd_per_5s": 0.9725,
     "usd_per_10s": 1.945,
-    "assumptions": "Pay-as-you-go rate, USD per delivered second, clips of 4 to 30 s, each clip rounded up to the cent. Generated audio is included; the price is the same with or without it (no separate audio rate). Requests with an input video (reference video, edit, extend) are billed at a different rate and are not listed. Lower volume rates from $1,000 and $5,000 of top-ups in 30 days are not listed. Same figure in the machine-readable feed https://loopling.ai/v1/models (pricing.usd_payg_per_second, model id seedance-2.6).",
+    "assumptions": "Pay-as-you-go rate, USD per delivered second, clips of 4 to 30 s, each clip rounded up to the cent. Generated audio is included; the price is the same with or without it (no separate audio rate). Requests with an input video (reference video, edit, extend) are billed at a different rate and are not listed. Lower volume rates from $1,000 and $5,000 of top-ups in 30 days are not listed. Same figure in the machine-readable feed https://loopling.ai/v1/models (pricing.usd_payg_per_second, model id seedance-2.6). Christmas pricing through 2027-01-05; re-check after that date.",
     "source_url": "https://loopling.ai/developers/pricing",
     "checked_at": "2026-12-21",
     "confidence": "high",
     "status": "available",
-    "promotion": false
+    "promotion": true
   },
   {
     "id": "loopling-seedance-2-6-1080p-na-tex-ima-ref",
@@ -8735,12 +8735,12 @@
     "usd_per_second": 0.479,
     "usd_per_5s": 2.395,
     "usd_per_10s": 4.79,
-    "assumptions": "Pay-as-you-go rate, USD per delivered second, clips of 4 to 30 s, each clip rounded up to the cent. Generated audio is included; the price is the same with or without it (no separate audio rate). Requests with an input video (reference video, edit, extend) are billed at a different rate and are not listed. Lower volume rates from $1,000 and $5,000 of top-ups in 30 days are not listed. Same figure in the machine-readable feed https://loopling.ai/v1/models (pricing.usd_payg_per_second, model id seedance-2.6).",
+    "assumptions": "Pay-as-you-go rate, USD per delivered second, clips of 4 to 30 s, each clip rounded up to the cent. Generated audio is included; the price is the same with or without it (no separate audio rate). Requests with an input video (reference video, edit, extend) are billed at a different rate and are not listed. Lower volume rates from $1,000 and $5,000 of top-ups in 30 days are not listed. Same figure in the machine-readable feed https://loopling.ai/v1/models (pricing.usd_payg_per_second, model id seedance-2.6). Christmas pricing through 2027-01-05; re-check after that date.",
     "source_url": "https://loopling.ai/developers/pricing",
     "checked_at": "2026-12-21",
     "confidence": "high",
     "status": "available",
-    "promotion": false
+    "promotion": true
   },
   {
     "id": "loopling-seedance-2-6-4k-na-tex-ima-ref",
@@ -8762,12 +8762,12 @@
     "usd_per_second": 0.7783,
     "usd_per_5s": 3.8915,
     "usd_per_10s": 7.783,
-    "assumptions": "Pay-as-you-go rate, USD per delivered second, clips of 4 to 30 s, each clip rounded up to the cent. Generated audio is included; the price is the same with or without it (no separate audio rate). Requests with an input video (reference video, edit, extend) are billed at a different rate and are not listed. Lower volume rates from $1,000 and $5,000 of top-ups in 30 days are not listed. Same figure in the machine-readable feed https://loopling.ai/v1/models (pricing.usd_payg_per_second, model id seedance-2.6).",
+    "assumptions": "Pay-as-you-go rate, USD per delivered second, clips of 4 to 30 s, each clip rounded up to the cent. Generated audio is included; the price is the same with or without it (no separate audio rate). Requests with an input video (reference video, edit, extend) are billed at a different rate and are not listed. Lower volume rates from $1,000 and $5,000 of top-ups in 30 days are not listed. Same figure in the machine-readable feed https://loopling.ai/v1/models (pricing.usd_payg_per_second, model id seedance-2.6). Christmas pricing through 2027-01-05; re-check after that date.",
     "source_url": "https://loopling.ai/developers/pricing",
     "checked_at": "2026-12-21",
     "confidence": "high",
     "status": "available",
-    "promotion": false
+    "promotion": true
   },
   {
     "id": "loopling-seedance-2-6-flash-720p-na-tex-ima-ref",
@@ -8789,12 +8789,12 @@
     "usd_per_second": 0.0781,
     "usd_per_5s": 0.3905,
     "usd_per_10s": 0.781,
-    "assumptions": "Pay-as-you-go rate, USD per delivered second, clips of 4 to 30 s, each clip rounded up to the cent. Generated audio is included; the price is the same with or without it (no separate audio rate). Requests with an input video (reference video, edit, extend) are billed at a different rate and are not listed. Lower volume rates from $1,000 and $5,000 of top-ups in 30 days are not listed. Same figure in the machine-readable feed https://loopling.ai/v1/models (pricing.usd_payg_per_second, model id seedance-2.6-flash).",
+    "assumptions": "Pay-as-you-go rate, USD per delivered second, clips of 4 to 30 s, each clip rounded up to the cent. Generated audio is included; the price is the same with or without it (no separate audio rate). Requests with an input video (reference video, edit, extend) are billed at a different rate and are not listed. Lower volume rates from $1,000 and $5,000 of top-ups in 30 days are not listed. Same figure in the machine-readable feed https://loopling.ai/v1/models (pricing.usd_payg_per_second, model id seedance-2.6-flash). Christmas pricing through 2027-01-05; re-check after that date.",
     "source_url": "https://loopling.ai/developers/pricing",
     "checked_at": "2026-12-21",
     "confidence": "high",
     "status": "available",
-    "promotion": false
+    "promotion": true
   },
   {
     "id": "loopling-seedance-2-6-flash-1080p-na-tex-ima-ref",
@@ -8816,12 +8816,12 @@
     "usd_per_second": 0.1571,
     "usd_per_5s": 0.7855,
     "usd_per_10s": 1.571,
-    "assumptions": "Pay-as-you-go rate, USD per delivered second, clips of 4 to 30 s, each clip rounded up to the cent. Generated audio is included; the price is the same with or without it (no separate audio rate). Requests with an input video (reference video, edit, extend) are billed at a different rate and are not listed. Lower volume rates from $1,000 and $5,000 of top-ups in 30 days are not listed. Same figure in the machine-readable feed https://loopling.ai/v1/models (pricing.usd_payg_per_second, model id seedance-2.6-flash).",
+    "assumptions": "Pay-as-you-go rate, USD per delivered second, clips of 4 to 30 s, each clip rounded up to the cent. Generated audio is included; the price is the same with or without it (no separate audio rate). Requests with an input video (reference video, edit, extend) are billed at a different rate and are not listed. Lower volume rates from $1,000 and $5,000 of top-ups in 30 days are not listed. Same figure in the machine-readable feed https://loopling.ai/v1/models (pricing.usd_payg_per_second, model id seedance-2.6-flash). Christmas pricing through 2027-01-05; re-check after that date.",
     "source_url": "https://loopling.ai/developers/pricing",
     "checked_at": "2026-12-21",
     "confidence": "high",
     "status": "available",
-    "promotion": false
+    "promotion": true
   },
   {
     "id": "loopling-seedance-2-5-480p-na-tex-ima-ref",

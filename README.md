@@ -307,7 +307,7 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 | Seedance 2.5 Flash | BytePlus ModelArk | 480p | n/a | $0.070 | $0.350 | $0.700 | high | [link](https://docs.byteplus.com/en/docs/modelark/model-pricing) |  |
 | Seedance 1.0 Lite | Replicate | 1080p | n/a | $0.072 | $0.360 | $0.720 | high | [link](https://replicate.com/bytedance/seedance-1-lite) |  |
 | Seedance 2.0 Mini | fal.ai | 480p | n/a | $0.0721 | $0.3605 | $0.721 | high | [link](https://fal.ai/models/bytedance/seedance-2.0/mini/text-to-video) |  |
-| Seedance 2.6 Flash | loopling | 720p | n/a | $0.0781 | $0.3905 | $0.781 | high | [link](https://loopling.ai/developers/pricing) |  |
+| Seedance 2.6 Flash | loopling | 720p | n/a | $0.0781 | $0.3905 | $0.781 | high | [link](https://loopling.ai/developers/pricing) | promo |
 | Seedance 2.5 | loopling | 480p | n/a | $0.0791 | $0.3955 | $0.791 | high | [link](https://loopling.ai/developers/pricing) | promo |
 | Seedance 2.0 | Higgsfield API | 480p | n/a | $0.080 | $0.400 | $0.800 | medium | [link](https://open.higgsfield.ai/pricing) |  |
 | Seedance 2.0 | Replicate | 480p | n/a | $0.080 | $0.400 | $0.800 | high | [link](https://replicate.com/bytedance/seedance-2.0) |  |
@@ -332,10 +332,10 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 | Seedance 2.0 Mini (hosted by Runway) | Runway API | 720p | n/a | $0.150 | $0.750 | $1.50 | high | [link](https://docs.dev.runwayml.com/guides/pricing/) |  |
 | Seedance 2.5 Flash | BytePlus ModelArk | 720p | n/a | $0.150 | $0.750 | $1.50 | high | [link](https://docs.byteplus.com/en/docs/modelark/model-pricing) |  |
 | Seedance 2.0 Mini | fal.ai | 720p | n/a | $0.1547 | $0.7735 | $1.55 | high | [link](https://fal.ai/models/bytedance/seedance-2.0/mini/text-to-video) |  |
-| Seedance 2.6 Flash | loopling | 1080p | n/a | $0.1571 | $0.7855 | $1.57 | high | [link](https://loopling.ai/developers/pricing) |  |
+| Seedance 2.6 Flash | loopling | 1080p | n/a | $0.1571 | $0.7855 | $1.57 | high | [link](https://loopling.ai/developers/pricing) | promo |
 | Seedance 2.5 | loopling | 720p | n/a | $0.1779 | $0.8895 | $1.78 | high | [link](https://loopling.ai/developers/pricing) | promo |
 | Seedance 2.0 | Replicate | 720p | n/a | $0.180 | $0.900 | $1.80 | high | [link](https://replicate.com/bytedance/seedance-2.0) |  |
-| Seedance 2.6 | loopling | 720p | n/a | $0.1945 | $0.9725 | $1.95 | high | [link](https://loopling.ai/developers/pricing) |  |
+| Seedance 2.6 | loopling | 720p | n/a | $0.1945 | $0.9725 | $1.95 | high | [link](https://loopling.ai/developers/pricing) | promo |
 | Seedance 2.5 (hosted by Runway) | Runway API | 480p | n/a | $0.200 | $1.00 | $2.00 | high | [link](https://docs.dev.runwayml.com/guides/pricing/) |  |
 | Seedance 2.5 Flash (hosted by Runway) | Runway API | 720p | n/a | $0.200 | $1.00 | $2.00 | high | [link](https://docs.dev.runwayml.com/guides/pricing/) |  |
 | Seedance 2.5 (US region endpoint) | fal.ai | 480p | n/a | $0.2205 | $1.10 | $2.21 | high | [link](https://fal.ai/models/bytedance/seedance-2.5/us/text-to-video) |  |
@@ -354,7 +354,7 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 | Seedance 2.5 | loopling | 1080p | n/a | $0.4378 | $2.19 | $4.38 | high | [link](https://loopling.ai/developers/pricing) | promo |
 | Seedance 2.0 | Replicate | 1080p | n/a | $0.450 | $2.25 | $4.50 | high | [link](https://replicate.com/bytedance/seedance-2.0) |  |
 | Seedance 2.5 (US region endpoint) | fal.ai | 720p | n/a | $0.473 | $2.37 | $4.73 | high | [link](https://fal.ai/models/bytedance/seedance-2.5/us/text-to-video) |  |
-| Seedance 2.6 | loopling | 1080p | n/a | $0.479 | $2.40 | $4.79 | high | [link](https://loopling.ai/developers/pricing) |  |
+| Seedance 2.6 | loopling | 1080p | n/a | $0.479 | $2.40 | $4.79 | high | [link](https://loopling.ai/developers/pricing) | promo |
 | Seedance 2.5 | BytePlus ModelArk | 1080p | n/a | $0.569 | $2.85 | $5.69 | high | [link](https://docs.byteplus.com/en/docs/modelark/model-pricing) |  |
 | Seedance 2.5 | Pika Developer API | 1080p | n/a | $0.5971 | $2.99 | $5.97 | medium | [link](https://dev.pika.art/models/bytedance/seedance-2.5/text-to-video/pricing) |  |
 | Seedance 2.0 | loopling | 4k | n/a | $0.5987 | $2.99 | $5.99 | high | [link](https://loopling.ai/developers/pricing) | promo |
@@ -362,7 +362,7 @@ Rows are grouped by model family below and sorted from cheapest to most expensiv
 | Seedance 2.0 | fal.ai | 1080p | n/a | $0.682 | $3.41 | $6.82 | high | [link](https://fal.ai/models/bytedance/seedance-2.0/text-to-video) |  |
 | Seedance 2.5 | loopling | 4k | n/a | $0.7035 | $3.52 | $7.04 | high | [link](https://loopling.ai/developers/pricing) | promo |
 | Seedance 2.0 (US region endpoint) | fal.ai | 1080p | n/a | $0.7484 | $3.74 | $7.48 | high | [link](https://fal.ai/models/bytedance/seedance-2.0/us/text-to-video) |  |
-| Seedance 2.6 | loopling | 4k | n/a | $0.7783 | $3.89 | $7.78 | high | [link](https://loopling.ai/developers/pricing) |  |
+| Seedance 2.6 | loopling | 4k | n/a | $0.7783 | $3.89 | $7.78 | high | [link](https://loopling.ai/developers/pricing) | promo |
 | Seedance 2.0 | BytePlus ModelArk | 4k | n/a | $0.780 | $3.90 | $7.80 | high | [link](https://docs.byteplus.com/en/docs/modelark/model-pricing) |  |
 | Seedance 2.5 | BytePlus ModelArk | 4k | n/a | $0.914 | $4.57 | $9.14 | high | [link](https://docs.byteplus.com/en/docs/modelark/model-pricing) |  |
 | Seedance 2.0 | Replicate | 4k | n/a | $1.00 | $5.00 | $10.00 | high | [link](https://replicate.com/bytedance/seedance-2.0) |  |
